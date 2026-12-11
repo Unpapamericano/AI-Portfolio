@@ -1,10 +1,16 @@
-# 🎬 Movies dataset template
+# Movie Data Explorer
 
-A simple Streamlit app showing movie data from [The Movie Database (TMDB)](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata). 
+Explore the Streamlit movie-data template and the TMDB tables it uses for movie and genre analysis.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://movies-dataset-template.streamlit.app/)
+Start with the genre summary, then open the Streamlit application to see how those records are presented.
 
-### How to run it on your own machine
+## Start here
+
+- [streamlit_app.py](streamlit_app.py)
+- [data/movies_genres_summary.csv](data/movies_genres_summary.csv)
+- [requirements.txt](requirements.txt)
+
+## Run locally
 
 1. Install the requirements
 
@@ -17,3 +23,7 @@ A simple Streamlit app showing movie data from [The Movie Database (TMDB)](https
    ```
    $ streamlit run streamlit_app.py
    ```
+
+## License
+
+See the [repository license](LICENSE).
